@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Details</title>
+    <link rel="icon" href="https://www.freepik.com/icon/register_11421986#fromView=keyword&page=2&position=9&uuid=32d48001-0460-488d-a976-152a1d047966">
+</head>
+<body>
+    <div class="container"></div>
+   <form action="https://tai.thetapacademy.com/login">
+    <h1>Course Registration Form</h1>
+    <fieldset>
+        <legend>Personal details</legend>
+        <table>
+        <tr>
+            <td><label for="fname">First Name</label></td>
+            <td> <input type="text" required id="fname" name="name"></td>
+        </tr>
+        <tr>
+            <td><label for="sname">Surname Name</label></td>
+            <td> <input type="text" required id="sname" name="sname"></td>
+        </tr>
+        <tr>
+            <td><label for="dob">DOB</label></td>
+            <td><input type="date" id="dob" name="birth"></td>
+        </tr>
+        <tr>
+            <td> <label for="appa">Father Name</label></td>
+            <td><input type="text" id="appa" name="nanna"></td>
+        </tr>
+        <tr>
+            <td><label for="mommy">Mother Name</label></td>
+            <td><input type="text" id="mommy" name="mom"></td>
+        </tr>
+        
+        <tr>
+            <td><label for="gamail">Email</label></td>
+            <td><input type="email" placeholder="roopesh@gmail.com" required id="gamil" name="mail"></td>
+        </tr>
+        <tr>
+            <td> <label for="security">Password</label></td>
+            <td><input type="password" required id="security" name="sec"></td>
+        </tr>
+        <tr>
+            <td> <label for="cpass">Confirm password</label></td>
+            <td><input type="password" required id="cpass" name="secure"></td>
+        </tr>
+        <tr>
+            <td><label for="sex">Gender</label></td>
+            <td>
+                <input type="radio" name="Gender" value="Male" id="sex" ><label for="">Male</label>
+               <input type="radio" name="Gender"value="Female" id="sex"><label for="">Female</label>
+               <input type="radio" name="Gender" value="Others" id="sex" ><label for="">Others</label>
+            </td>
+        </tr>
+        <tr>
+            <td> <label for="coun">Select country</label></td>
+            <td> <select name="selle" id="coun">
+        <option value="---Select one country---"  id="coun" name="desi">---Select one country---</option>
+        <option value="India"  id="coun" name="desi">India</option>
+         <option value="USA"  id="coun" name="desi">USA</option>
+          <option value="Australia"  id="coun" name="desi">Australia</option>
+      </select></td>
+        </tr>
+        <tr>
+            <td> <label for="resu">Upload resume</label></td>
+            <td><input type="file" multiple id="resu" name="resume"></td>
+        </tr>
+        </table>
+    </fieldset>
+      <fieldset>
+        <legend>Course Details</legend>
+          <table>
+            <tr>
+            <td> <label for="course">Select Course</label></td>
+            <td><select name="corse" id="course">
+            <option value="--select one course--" id="course">--select one course--</option>
+            <option value="Java Full stack"id="course">Java Full stack</option>
+            <option value="Python full stack"id="course">Python full stack</option>
+            <option value="VLSI Cod"id="corse">VLSI Code</option>
+        </select>
+       </td>
+        <tr>
+            <td> <label for="delivery">Delivery Mode</label></td>
+            <td>
+        <input type="radio" name="del" id="deliver"><label for="del">Online</label>
+        <input type="radio"name="del" id="deliver"><label for="del">Offline</label>
+         </td>
+        </tr>
+    </table>
+    </fieldset>
+        <fieldset>
+            <legend>Comments</legend>
+        <textarea name="comm" id="comm" cols="50" rows="5"></textarea><br>
+        </fieldset>
+        <input type="button" value="Submit" id="sell">
+    </div>
+   </form>
+</body>
+</html>
